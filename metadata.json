@@ -1,0 +1,6 @@
+{
+  "name": "ICT Programming Master – HSC & Alim",
+  "description": "Complete exam-oriented ICT Chapter 5 (Programming Language) preparation app for HSC and Alim students in Bangladesh with interactive algorithms, flowcharts, C programs, dry-run tracer, question bank, and PDF study sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

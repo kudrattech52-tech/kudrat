@@ -14,6 +14,7 @@ import {
   FileText,
   Trophy
 } from 'lucide-react';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface NavbarProps {
   activeTab: string;
@@ -70,7 +71,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <span className="text-base sm:text-lg font-black text-slate-100 tracking-tight">
-                ICT Programming Master
+                ICT PROGRAM MASTER
               </span>
               <span className="px-2 py-0.5 bg-cyan-950 text-cyan-400 border border-cyan-800/80 rounded-md text-[10px] font-bold">
                 অধ্যায় ৫
@@ -121,6 +122,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             <Sparkles className="w-3.5 h-3.5 text-purple-400" />
             <span className="hidden sm:inline">বাংলা এআই শিক্ষক</span>
           </button>
+
+          {/* PWA Install Button (hidden automatically when installed) */}
+          <PWAInstallButton />
 
           {/* Prominent PDF button */}
           <button

@@ -14,6 +14,7 @@ import { AchievementsArena } from './components/AchievementsArena';
 import { AchievementCelebrationModal } from './components/AchievementCelebrationModal';
 import { PdfStudySheetGenerator } from './components/PdfStudySheetGenerator';
 import { AiTutorModal } from './components/AiTutorModal';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { loadUserProgress, saveUserProgress } from './utils/storage';
 import { UserProgress, AchievementBadge } from './types';
 import { evaluateBadges, ACHIEVEMENTS_LIST } from './data/achievementsData';
@@ -228,6 +229,9 @@ export default function App() {
           setActiveTab('achievements');
         }}
       />
+
+      {/* Offline Status Toast */}
+      <OfflineIndicator />
 
       {/* Footer (hidden on print) */}
       <footer className="no-print mt-auto border-t border-slate-900 bg-slate-950 py-6 text-center text-xs text-slate-500">
